@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Playground</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Animate.css -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  >
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>Library Playground</h1>
+  <p>A simple project using jQuery and Animate.css</p>
+</header>
+
+<!-- SECTION 1 -->
+<section>
+  <h2>Section 1: Image Movement</h2>
+  <p>Click the buttons to move the image.</p>
+
+  <div id="image-box">
+    <img id="move-image" src="images/city-building.jpg" alt="City building">
+  </div>
+
+  <div class="buttons">
+    <button id="up">Up</button>
+    <button id="down">Down</button>
+    <button id="left">Left</button>
+    <button id="right">Right</button>
+    <button id="reset">Reset</button>
+  </div>
+
+  <p class="tip">Tip: Movement uses jQuery and CSS transform.</p>
+</section>
+
+<!-- SECTION 2 -->
+<section>
+  <h2>Section 2: Interactive Trivia Question</h2>
+  <p>Which city is the biggest city in Saskatchewan?</p>
+
+  <button class="answer" data-correct="false">Regina</button>
+  <button class="answer" data-correct="true">Saskatoon</button>
+  <button class="answer" data-correct="false">Prince Albert</button>
+
+  <p id="result"></p>
+</section>
+
+<!-- SECTION 3 -->
+<section id="scroll-section">
+  <h2>Section 3: Scroll-Activated Image Movement</h2>
+  <p>Scroll down and the image will slide in when visible.</p>
+
+  <img
+    id="scroll-image"
+    src="images/city-street.jpg"
+    alt="City street"
+  >
+
+  <p class="tip">This effect uses scrolling and Animate.css.</p>
+</section>
+
+<!-- SECTION 4 -->
+<section>
+  <h2>Section 4: Choose-Your-Own-Adventure</h2>
+  <p>You arrive in a busy city. Where do you want to go?</p>
+
+  <button id="downtown">Go Downtown</button>
+  <button id="park">Go to the Park</button>
+  <button id="home">Go Back Home</button>
+
+  <p id="story">Your story will appear here...</p>
+</section>
+
+<footer>
+  <p>Made for MULT-128 Library Playground</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
